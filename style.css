@@ -1,0 +1,49 @@
+body {
+    font-family: sans-serif;
+    text-align: center;
+    margin-top: 40px;
+}
+
+#board {
+    display: grid;
+    grid-template-columns: repeat(3, 80px);
+    gap: 4px;
+    justify-content: center;
+    margin: 20px auto;
+}
+
+.cell {
+    width: 80px;
+    height: 80px;
+    font-size: 28px;
+    cursor: pointer;
+}
+#startBtn {
+    background: blue;
+    color: white;
+    border: none;
+    padding: 10px;
+}
+
+.cell:disabled {
+    cursor: not-allowed;
+}
+
+#setup {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 250px;
+    margin: 0 auto;
+}
+#setup input {
+    display: block;
+    margin: 4px;
+    padding: 4px;
+}
+
+#status {
+    font-size: 20px;
+    margin-top: 10px;
+    min-height: 28px;
+}
